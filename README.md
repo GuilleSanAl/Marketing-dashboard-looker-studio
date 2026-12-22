@@ -20,8 +20,8 @@ built in Looker Studio on top of a synthetic dataset generated in Python.
 Python (Pandas, NumPy), Google Sheets, Looker Studio.
 
 ## Repository contents
-- `dataset.ipynb`: script that creates the synthetic dataset. [Rename to your file]
-- `tcs_dataset.csv`: the generated dataset. [Rename to your file]
+- `dataset.ipynb`: script that creates the synthetic dataset.
+- `tcs_dataset.csv`: the generated dataset.
 - `Technical_Customer_Succes.pdf´: pdf of the dashboard.
 
 ## Notes
