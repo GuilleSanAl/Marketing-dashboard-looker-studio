@@ -1,5 +1,3 @@
-# marketing-dashboard-looker-studio
-
 # Cross-Channel Marketing Executive Summary Dashboard
 
 An interactive executive dashboard for cross-channel marketing performance,
