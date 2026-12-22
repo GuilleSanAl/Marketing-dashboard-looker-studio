@@ -22,7 +22,7 @@ Python (Pandas, NumPy), Google Sheets, Looker Studio.
 ## Repository contents
 - `dataset.ipynb`: script that creates the synthetic dataset.
 - `tcs_dataset.csv`: the generated dataset.
-- `Technical_Customer_Succes.pdf´: pdf of the dashboard.
+- `Technical_Customer_Succes.pdf`: pdf of the dashboard.
 
 ## Notes
 All data is synthetic and was generated for demonstration purposes.
