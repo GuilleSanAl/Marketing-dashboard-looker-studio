@@ -20,9 +20,8 @@ built in Looker Studio on top of a synthetic dataset generated in Python.
 Python (Pandas, NumPy), Google Sheets, Looker Studio.
 
 ## Repository contents
-- `generate_data.py`: script that creates the synthetic dataset. [Rename to your file]
-- `data/marketing_data.csv`: the generated dataset. [Rename to your file]
-- `images/`: screenshots of the dashboard.
+- `dataset.ipynb`: script that creates the synthetic dataset. [Rename to your file]
+- `data/tcs_dataset.csv`: the generated dataset. [Rename to your file]
 
 ## Notes
 All data is synthetic and was generated for demonstration purposes.
